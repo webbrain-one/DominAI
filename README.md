@@ -1,12 +1,14 @@
+
+
 # DominAI
 An AI for the final project of CS221: A dominoes AI
 
 Fall 2016
 
-No files require arguments, so the following are runnable using the following command
+No files require arguments, so the following are runnable using the following command (note: this project requires Python 2 due to legacy syntax):
 
 ```
-python name_of_program.py
+python2 name_of_program.py
 ```
 
 - *smart_smart.py*: PIMC team plays multiple rounds against IMS team 
